@@ -6,3 +6,9 @@ I also built [AgentForge](https://github.com/kunwar-vikrant/AgentForge), which t
 On the side, I poke at [multimodal RAG](https://github.com/kunwar-vikrant/multimodalRag) and occasionally build cool and crazy stuff :P
 
 Mostly, I keep CPUs and GPUs busy and pagers quiet.
+
+Mostly, I keep CPUs and GPUs busy and pagers quiet.
+
+[LinkedIn](https://in.linkedin.com/in/kunwarvikrant) .
+
+
